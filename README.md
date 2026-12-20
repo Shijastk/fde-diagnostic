@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# FDE Diagnostic – Day 1
 
-## Getting Started
+This repository is the starting point for the FDE Program Day 1 diagnostic activity.
 
-First, run the development server:
+## Before the class
+
+Make sure you have:
+
+- Node.js 24 LTS
+- Git
+- Python 3.13
+- Visual Studio Code
+
+You should have already cloned your own private copy of this repository and completed the setup check.
+
+## Important
+
+**Do not open or inspect these files before the mentor starts the Day 1 activity:**
+
+- `DIAGNOSTIC.md`
+- `app/requests/[id]/page.js`
+- `python/triage.py`
+
+Do not use AI tools to inspect or solve these files before or during the diagnostic.
+
+## During the class
+
+Your mentor will tell you when to begin.
+
+You will work independently on your own laptop. Official documentation is allowed.
+
+All diagnostic answers must be written in `ANSWERS.md`.
+
+You will also use `CLIENT-NOTES.md` during the client discussion.
+
+## Run the project
+
+Open this repository folder in VS Code.
+
+Open the integrated terminal and run:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the local URL printed in the terminal.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Do not start the diagnostic tasks until your mentor tells you to begin.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Rules
 
-## Learn More
+- Use your own laptop.
+- Do not use AI tools during the diagnostic.
+- Do not get help from classmates.
+- Official documentation is allowed.
+- Ask your mentor privately for a hint if you are stuck.
+- You may skip a task and return to it later.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This activity helps your mentor understand your current skills and identify where you need support. It is not an exam.
